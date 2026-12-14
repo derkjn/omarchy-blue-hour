@@ -1,0 +1,37 @@
+mode = "dark"
+
+# The Catppuccin blue the boot/shutdown logo is shaded from, dimmed toward the
+# logo's own darker gradient bands (#76a8f9 / #3168c2).
+accent = "#7fa6ea"
+selection = "#333c54"
+muted = "#4f5870"
+
+# Catppuccin's base, cooled and deepened to the logo's darkest navy.
+background = "#151a26"
+dark_background = "#10141d"
+darker_background = "#0b0e15"
+lighter_background = "#242c40"
+
+foreground = "#c3cbe4"
+dark_foreground = "#616b85"
+light_foreground = "#b1b9d3"
+bright_foreground = "#d5dcee"
+
+red = "#d98fa3"
+yellow = "#ddcb9d"
+orange = "#dbaa9d"
+green = "#92c795"
+cyan = "#83c5be"
+blue = "#7fa6ea"
+magenta = "#d7b0d2"
+brown = "#6f5c58"
+
+bright_red = "#e493ae"
+bright_yellow = "#e9d5a6"
+bright_green = "#9bd69b"
+bright_cyan = "#8fd8d0"
+bright_blue = "#93b6ee"
+bright_magenta = "#e7b8dd"
+
+# Catppuccin's mauve, dimmed, for the app icons.
+icon_mark = "#b9a2e8"
